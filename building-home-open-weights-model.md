@@ -13,7 +13,12 @@ So lets have a go at building an open-weights model for building software.
 * Opened acounts with:
 	* [Hugging Face](https://huggingface.co/welcome) for models and datasets
 	* [Weights and Biases](https://wandb.ai/site/) for loss curves and settings for training runs
-	* 
+* Key takeaways:
+    * 
 
 ### Stage 2: run models locally
-* We will use Ollama for this.  Some shortcuts on running them
+* We will use Ollama for this.  Some shortcuts on running them:
+* Find all the models at https://ollama.com/library
+* Today we are running `ollama run qwen3-coder`
+* Key takeaways:
+    * 
